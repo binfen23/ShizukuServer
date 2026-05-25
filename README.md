@@ -54,7 +54,7 @@
 ### 2️⃣ 编译（一键）
 
 ```powershell
-cd ShizukuServer-src
+cd ShizukuServer
 .\gradlew.bat assembleDebug
 ```
 
@@ -158,7 +158,7 @@ curl -X POST http://192.168.1.123:8080/exec \
 ## 📂 项目结构
 
 ```
-ShizukuServer-src/
+ShizukuServer/
 ├── android-sdk/                          # 内置 Android SDK
 ├── app/
 │   └── src/main/
